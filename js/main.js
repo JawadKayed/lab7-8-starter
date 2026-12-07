@@ -50,7 +50,7 @@ function priceLabel(price) {
 // Builds the HTML for one responsive menu card.
 function cardHTML(item) {
   return `
-    <div class="col-12 col-md-6 col-lg-4">
+    <div class="col-12 md:col-6 lg:col-4">
       <article class="card h-100">
         <div class="card-body">
           <h2 class="h5 card-title">${item.title}</h2>
